@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sirote — Les boissons du café, à la maison. Vois ce que tu économises.</title>
+<meta name="description" content="Sirote propose 60 recettes de boissons façon café, 9 sirops et une base de cold brew à faire chez toi, et calcule ce que tu économises par rapport aux prix du café.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#4D7C5B">
+<link rel="canonical" href="https://siroteapp.com/fr/">
+<link rel="alternate" hreflang="en" href="https://siroteapp.com/">
+<link rel="alternate" hreflang="fr" href="https://siroteapp.com/fr/">
+<link rel="alternate" hreflang="es" href="https://siroteapp.com/es/">
+<link rel="alternate" hreflang="pt" href="https://siroteapp.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://siroteapp.com/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sirote">
+<meta property="og:title" content="Sirote — Les boissons du café, à la maison. Vois ce que tu économises.">
+<meta property="og:description" content="Sirote propose 60 recettes de boissons façon café, 9 sirops et une base de cold brew à faire chez toi, et calcule ce que tu économises par rapport aux prix du café.">
+<meta property="og:url" content="https://siroteapp.com/fr/">
+<meta property="og:image" content="https://siroteapp.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sirote — Les boissons du café, à la maison. Vois ce que tu économises.">
+<meta name="twitter:description" content="Sirote propose 60 recettes de boissons façon café, 9 sirops et une base de cold brew à faire chez toi, et calcule ce que tu économises par rapport aux prix du café.">
+<meta name="twitter:image" content="https://siroteapp.com/og-image.png">
+<style>
+:root{--sage:#4D7C5B;--sage-d:#3F6A4D;--caramel:#C87941;--bg:#fff;--alt:#F7F4EE;--text:#1d1d1f;--muted:#6e6e73;--line:#e6e1d8;--card:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#141714;--alt:#1b1f1b;--text:#f2f2f0;--muted:#a1a6a1;--line:#2c322c;--card:#1b1f1b;--sage:#6fa583;--sage-d:#8bbb9d}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--sage);text-underline-offset:3px}a:hover{color:var(--sage-d)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--bg);padding:8px 12px;border-radius:8px;z-index:9}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}.narrow{max-width:720px}
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;padding:8px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:20px;letter-spacing:-.01em}
+.brand img{width:32px;height:32px;border-radius:8px;display:block}
+nav{display:flex;align-items:center;gap:18px;font-size:15px}nav a{color:var(--muted);text-decoration:none}nav a:hover,nav a[aria-current]{color:var(--text)}
+.lang{display:flex;gap:2px;border:1px solid var(--line);border-radius:999px;padding:2px}
+.lang a{padding:3px 10px;border-radius:999px;font-size:13px;font-weight:600;color:var(--muted)}
+.lang a[aria-current]{background:var(--sage);color:#fff}
+.hero{text-align:center;padding:72px 0 56px}
+.hero img.app{width:128px;height:128px;border-radius:29px;box-shadow:0 14px 40px rgba(77,124,91,.28)}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.08;letter-spacing:-.025em;margin:28px 0 16px;font-weight:750}
+h1 .accent{color:var(--caramel)}
+h2{font-size:clamp(24px,3.6vw,34px);letter-spacing:-.02em;line-height:1.15;margin:0 0 20px}
+h3{font-size:19px;margin:0 0 6px;letter-spacing:-.01em}
+.lead{font-size:clamp(18px,2.4vw,22px);color:var(--muted);max-width:640px;margin:0 auto 28px}
+.btn{display:inline-block;background:var(--sage);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;font-size:17px}
+.btn:hover{background:var(--sage-d);color:#fff}
+.btn.soon{background:var(--text);color:var(--bg);cursor:default}.btn.soon:hover{background:var(--text);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--sage);border:1.5px solid var(--sage)}.btn.ghost:hover{background:var(--sage);color:#fff}
+.small{font-size:14px;color:var(--muted);margin-top:14px}
+section{padding:56px 0}.alt{background:var(--alt)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card .dot{width:10px;height:10px;border-radius:50%;background:var(--caramel);margin-bottom:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--caramel);margin-bottom:8px}
+.center{text-align:center}
+main.page{padding:48px 0 72px}
+main.page h1{font-size:clamp(32px,5vw,44px);margin:0 0 10px}
+main.page .lead{margin:0 0 28px;max-width:none}
+main.page h2{font-size:22px;margin:36px 0 10px}
+main.page p,main.page li{color:var(--text)}main.page ul{padding-left:22px}main.page li{margin:6px 0}
+.meta{color:var(--muted);font-size:15px;margin-bottom:24px}
+details{border-bottom:1px solid var(--line);padding:4px 0}
+summary{cursor:pointer;font-weight:600;padding:16px 28px 16px 0;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:24px;color:var(--caramel);font-weight:400}
+details[open] summary::after{content:"\2212"}
+details .a{padding:0 0 16px;color:var(--text)}details .a p{margin:0 0 10px}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
+footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}footer a{color:var(--muted)}footer a:hover{color:var(--text)}
+footer .links{display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:760px){.grid,.two{grid-template-columns:1fr}.hero{padding:48px 0 36px}section{padding:40px 0}nav{gap:12px}}
+@media (max-width:480px){.bar{justify-content:center}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header><div class="wrap bar">
+<a class="brand" href="/fr/"><img src="/assets/sirote-icon-512.png" width="32" height="32" alt="">Sirote</a>
+<nav aria-label="Main"><a href="/fr/support.html">Assistance</a><div class="lang" role="group" aria-label="Langue"><a href="/" hreflang="en" lang="en" title="English">EN</a><a href="/fr/" hreflang="fr" lang="fr" title="Français" aria-current="true">FR</a><a href="/es/" hreflang="es" lang="es" title="Español">ES</a><a href="/pt/" hreflang="pt" lang="pt" title="Português">PT</a></div></nav>
+</div></header>
+<main id="main">
+<div class="wrap hero">
+<img class="app" src="/assets/sirote-icon-512.png" width="128" height="128" alt="Sirote">
+<h1>Les boissons du café, à la maison.<br><span class="accent">Vois ce que tu économises.</span></h1>
+<p class="lead">60 boissons, 9 sirops et une base de cold brew, avec des étapes simples, des minuteurs intégrés et un total de ce que tu économises par rapport aux prix du café.</p>
+<!-- APPSTORE_PLACEHOLDER: replace href="#" and the label once the App Store page exists -->
+<a class="btn soon" href="#" data-appstore-placeholder aria-disabled="true">Bientôt sur l’App Store</a>
+<p class="small">Pour iPhone et iPad · Gratuit pour commencer. Sirote Pro débloque toutes les recettes.</p>
+</div>
+<section class="alt"><div class="wrap"><div class="grid"><div class="card"><div class="dot"></div><h3>Les classiques du café, chez toi</h3><p>Lattes, cold brews, matcha, chaï, rafraîchissants, boissons de saison et boissons mixées, avec des quantités et des étapes claires.</p></div><div class="card"><div class="dot"></div><h3>Tes économies, dans ta devise</h3><p>Note chaque boisson que tu prépares et vois ce que tu économises par rapport aux prix du café. Choisis ton pays ou règle tes propres prix.</p></div><div class="card"><div class="dot"></div><h3>Sirops et base de cold brew</h3><p>Neuf sirops et une base de cold brew à préparer une fois et à garder au frigo, avec la durée de conservation de chacun.</p></div><div class="card"><div class="dot"></div><h3>Pas à pas, avec minuteurs</h3><p>Un mode guidé t’accompagne à chaque étape et chronomètre celles qui en ont besoin.</p></div><div class="card"><div class="dot"></div><h3>Confidentiel par conception</h3><p>Pas de compte, pas de pub, pas de suivi. Ton historique, tes favoris et tes prix restent sur ton appareil.</p></div><div class="card"><div class="dot"></div><h3>Dans ta langue</h3><p>Anglais, français, espagnol et portugais, en unités métriques ou américaines.</p></div></div></div></section>
+<section><div class="wrap"><h2 class="center">Commence gratuitement. Passe Pro quand tu es accro.</h2>
+<div class="two">
+<div class="card"><span class="tag">Gratuit</span><p>Chaque catégorie inclut ses recettes les plus emblématiques : latte, cappuccino, latte glacé, cold brew classique, les classiques matcha et chaï, citronnade et plus encore. Le sirop simple et le sirop de cassonade sont aussi gratuits.</p></div>
+<div class="card"><span class="tag">Sirote Pro</span><p>Débloque toutes les autres recettes. Choisis un abonnement mensuel ou annuel. L’abonnement annuel démarre par un essai gratuit de 7 jours pour les nouveaux abonnés éligibles. Résiliation à tout moment dans les réglages de ton compte Apple.</p><p class="small"><a href="/fr/terms.html">Conditions d’abonnement →</a></p></div>
+</div></div></section>
+<section class="alt"><div class="wrap center"><h2>Une question ?</h2><p class="lead">Restaurer un achat, résilier, être remboursé : les réponses sont sur la page d’assistance.</p><a class="btn ghost" href="/fr/support.html">Aller à l’assistance</a></div></section>
+</main>
+<footer><div class="wrap"><div class="row">
+<div>© 2026 Sirote. Tous droits réservés.</div>
+<div class="links"><a href="/fr/support.html">Assistance</a><a href="/fr/privacy.html">Confidentialité</a><a href="/fr/terms.html">Conditions</a><a href="mailto:support@siroteapp.com">support@siroteapp.com</a></div>
+</div></div></footer>
+</body>
+</html>
